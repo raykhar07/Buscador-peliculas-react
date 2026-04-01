@@ -1,0 +1,115 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #f80, #fc0);
+    min-height: 100dvh;
+    color: #000;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 40px;
+    font-weight: 800;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    width: 75%;
+    padding: 10px;
+    border: 2px solid #fff;
+    background-color: #333;
+    filter: drop-shadow(0px 0px 5px #fff) drop-shadow(0px 0px 8px #fff);
+    border-radius: 4px;
+    color: #fff;
+}
+
+input::placeholder{
+    color: #ccc;
+}
+
+button {
+    padding: 15px 5px;
+    width: 25%;
+    background-color: #f40;
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 20px;
+    filter: drop-shadow(0px 0px 5px #fff) drop-shadow(0px 0px 8px #fff);
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+.movie-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.movie-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 4px;
+    filter: drop-shadow(0px 0px 5px #fff) drop-shadow(0px 0px 5px #fff);
+}
+
+.movie-card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+.movie-card h2 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.movie-card p {
+    margin-bottom: 5px;
+}
+
+  /* Estilos para móviles */
+@media (max-width: 600px) {
+h1 {
+    font-size: 20px;
+}
+
+input[type="text"] {
+    width: 100%;
+}
+
+button {
+    padding: 8px 16px;
+}
+
+.movie-list {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.movie-card {
+    padding: 10px;
+}
+
+.movie-card h2 {
+    font-size: 16px;
+}
+}
